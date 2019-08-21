@@ -1,10 +1,10 @@
-If you agree, just put `+1`
+If you agree, just put `+1`. if step in this plan is done, we will pust `(done)` after the title of the step.
 
 # No business included
 
 1. Determine our minimum goal
 
-   **Guseyn**: create an application with basic features that we are agreed to include in the app
+   **Guseyn**: create an application (first release) with basic features that we are agreed to include in the app for the devices
 
    **Gleb**:
 
@@ -56,11 +56,17 @@ If you agree, just put `+1`
 
    **Gleb**:
 
-1. Create a set of tasks that we need to solve to create the app(s) (links)
+1. Determine tech details, such as where we are going deploy our app, what kinda architecture we are going to use (links)
 
    **Guseyn**:
 
    **Gleb**:
+
+1. Create an architecture for the app (links to schemes and graphs)
+
+   **Tech leader**:
+
+1. Create a set of tasks that we need to solve to create the app(s)
 
    P.S. If we are going to create the app for mobile devices and desktop, we need to create several set of task (if we are going to use different repos, which is preferable)
 1. Create a schedule (links)
@@ -74,6 +80,8 @@ If you agree, just put `+1`
    **Guseyn**:
 
    **Gleb**:
+
+1. Create a pipeline for the app
 
 1. Then we'll just implementing and testing the app, and further plan is for future where we are succeeded to implement the app
 
