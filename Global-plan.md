@@ -6,7 +6,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
    **Guseyn**: create an application (first release) with basic features that we are agreed to include in the app for the devices we are agreed to support
 
-   **Gleb**: I'd like to see deployed version with predefined set of implemented features. All of them target the financial management needs.
+   **Gleb**: I'd like to see deployed version that provide all features we agreed on. All of them realte to financial management scope.
 
 1. Determine our motivations
 
