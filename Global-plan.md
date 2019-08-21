@@ -8,13 +8,13 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
    **Gleb**:
 
-1. Determine our roles: tech leader, designer, backend and frontend developers, marketing person(?) and so on
+1. Determine our motivations
 
    **Guseyn**:
 
    **Gleb**:
 
-1. Determine our motivations
+1. Decide what kinda features we are going to have in the first release
 
    **Guseyn**:
 
@@ -26,7 +26,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
    **Gleb**:
 
-1. Decide what kinda features we are going to have in the first release
+1. Determine our roles: tech leader, designer, backend and frontend developers, marketing person(?) and so on
 
    **Guseyn**:
 
