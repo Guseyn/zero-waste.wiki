@@ -56,7 +56,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
    **Gleb**:
 
-1. Determine tech details, such as where we are going deploy our app, what kinda architecture we are going to use (links)
+1. Determine tech details, such as where we are going deploy our app, what kinda architecture we are going to use, and where we are going to store docs (links)
 
    **Guseyn**:
 
