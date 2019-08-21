@@ -4,7 +4,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
 1. Determine our minimum goal
 
-   **Guseyn**: create an application (first release) with basic features that we are agreed to include in the app for the devices
+   **Guseyn**: create an application (first release) with basic features that we are agreed to include in the app for the devices we are agreed to support
 
    **Gleb**:
 
