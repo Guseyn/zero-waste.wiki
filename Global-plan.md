@@ -44,13 +44,13 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
    **Gleb**:
 
-1. Determine a stack of technologies
+1. Determine what kinda devices we are going to support for the first release
 
    **Guseyn**:
 
    **Gleb**:
 
-1. Determine what kinda devices we are going to support for the first release
+1. Determine a stack of technologies
 
    **Guseyn**:
 
