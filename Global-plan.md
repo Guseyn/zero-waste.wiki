@@ -20,6 +20,13 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
    https://github.com/Guseyn/zero-waste/wiki/List-Of-Features
 
+
+1. Create a final model of the app (without visual design)
+
+   **Guseyn**:
+
+   **Gleb**:
+
 1. Create a list of risks (put here just link to it)
 
    **Guseyn**:
@@ -33,12 +40,6 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
    **Gleb**:
 
 1. Decide how much time in total everybody is going to spend on creating this app
-
-   **Guseyn**:
-
-   **Gleb**:
-
-1. Create a final model of the app (without visual design)
 
    **Guseyn**:
 
