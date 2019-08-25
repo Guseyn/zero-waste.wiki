@@ -4,9 +4,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
 1. Determine our minimum goal
 
-   **Guseyn**: create an application (first release) with basic features that we are agreed to include in the app for the devices we are agreed to support
-
-   **Gleb**: I'd like to see deployed version that provide all features we agreed on. All of them relate to financial management scope.
+   Create an application(which is the same for web and mobile) with basic features that we are agreed with quality that satisfy all members in the team.  
 
 1. Determine our motivations
 
