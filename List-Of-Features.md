@@ -7,3 +7,4 @@
 1. Total profit in percentages as number for all exchange operations for today (operations, current currency)
 1. Chart for total profit in percentages for all exchange operations (operations, current currency)
 1. Google Oauth
+1. List of currency rates (list of account currencies)
