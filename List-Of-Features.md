@@ -2,4 +2,4 @@
 1. Operation for account: add money, withdrawal money, exchange between accounts, enter current amount, undo operation
 1. My total amount (currency)
 1. My total amount for period (period, currency) => chart
-1. My exchange operations: add operation, undo operation
+1. My amount on account in specified different currency (amount, account currency, specified different currency)
