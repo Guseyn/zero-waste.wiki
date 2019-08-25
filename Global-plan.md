@@ -18,9 +18,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
 1. Decide what kinda features we are going to have in the first release
 
-   **Guseyn**:
-
-   **Gleb**:
+   https://github.com/Guseyn/zero-waste/wiki/List-Of-Features
 
 1. Create a list of risks (put here just link to it)
 
