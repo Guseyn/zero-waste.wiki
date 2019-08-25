@@ -6,3 +6,4 @@
 1. My exchange operations (for accounts in different currencies) with profit in percentages for today (amount, from currency, to currency, fee)
 1. Total profit in percentages as number for all exchange operations for today (operations, current currency)
 1. Chart for total profit in percentages for all exchange operations (operations, current currency)
+1. Google Oauth
