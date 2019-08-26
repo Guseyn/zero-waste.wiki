@@ -20,6 +20,11 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
    https://github.com/Guseyn/zero-waste/wiki/List-Of-Features
 
+1. Describe the app you want to build and use
+
+   **Guseyn**: https://github.com/Guseyn/zero-waste/issues/2
+
+   **Gleb**: https://docs.google.com/document/d/1o7t07plljPzflM0lMl9eUs_jIgzkYsX3mfMoD6yTTC0
 
 1. Create a final model of the app (without visual design)
 
